@@ -1,6 +1,6 @@
 """
-Local Flask development server
-Run this for local development: python app.py
+Flask application for Restaurant Menu Manager
+Works both locally and on Vercel serverless
 No database required - uses in-memory storage!
 No Node.js required - vanilla JavaScript frontend!
 """
