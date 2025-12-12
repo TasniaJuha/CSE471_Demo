@@ -1,0 +1,15 @@
+{
+  "name": "restaurant-menu-manager-flask",
+  "version": "1.0.0",
+  "description": "Mini Restaurant Menu Manager - Flask & React Stack",
+  "scripts": {
+    "install-all": "npm install && cd frontend && npm install",
+    "dev": "cd frontend && npm start",
+    "build": "cd frontend && npm run build",
+    "vercel-build": "cd frontend && npm install && npm run build"
+  },
+  "keywords": ["flask", "react", "restaurant", "menu", "vercel", "python"],
+  "author": "",
+  "license": "MIT"
+}
+
